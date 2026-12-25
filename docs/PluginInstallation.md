@@ -29,7 +29,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { PluginInstallation } from ''
+import type { PluginInstallation } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {

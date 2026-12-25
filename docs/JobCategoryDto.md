@@ -15,11 +15,12 @@ Name | Type
 `agentIds` | Array&lt;string&gt;
 `createdAt` | Date
 `updatedAt` | Date
+`organizationId` | string
 
 ## Example
 
 ```typescript
-import type { JobCategoryDto } from ''
+import type { JobCategoryDto } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
@@ -32,6 +33,7 @@ const example = {
   "agentIds": null,
   "createdAt": null,
   "updatedAt": null,
+  "organizationId": null,
 } satisfies JobCategoryDto
 
 console.log(example)

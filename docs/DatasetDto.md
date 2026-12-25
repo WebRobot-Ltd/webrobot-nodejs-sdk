@@ -31,7 +31,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { DatasetDto } from ''
+import type { DatasetDto } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {

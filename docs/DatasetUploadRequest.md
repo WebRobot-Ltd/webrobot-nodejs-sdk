@@ -13,7 +13,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { DatasetUploadRequest } from ''
+import type { DatasetUploadRequest } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {

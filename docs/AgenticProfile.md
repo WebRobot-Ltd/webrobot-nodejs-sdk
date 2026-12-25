@@ -11,17 +11,22 @@ Name | Type
 `version` | string
 `description` | string
 `organizationId` | string
+`endCustomerId` | string
 `enabled` | boolean
 `spec` | string
 `specYaml` | string
 `createdAt` | Date
 `updatedAt` | Date
 `createdById` | number
+`ownerUserId` | string
+`locked` | boolean
+`sourceListingId` | number
+`surface` | string
 
 ## Example
 
 ```typescript
-import type { AgenticProfile } from ''
+import type { AgenticProfile } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
@@ -30,12 +35,17 @@ const example = {
   "version": null,
   "description": null,
   "organizationId": null,
+  "endCustomerId": null,
   "enabled": null,
   "spec": null,
   "specYaml": null,
   "createdAt": null,
   "updatedAt": null,
   "createdById": null,
+  "ownerUserId": null,
+  "locked": null,
+  "sourceListingId": null,
+  "surface": null,
 } satisfies AgenticProfile
 
 console.log(example)

@@ -24,15 +24,17 @@ Name | Type
 `pysparkCode` | string
 `pythonExtensions` | string
 `stackType` | string
+`organizationId` | string
 `generatedAt` | Date
 `toolIds` | Array&lt;string&gt;
 `createdAt` | Date
 `updatedAt` | Date
+`pipelineYaml` | string
 
 ## Example
 
 ```typescript
-import type { AgentDto } from ''
+import type { AgentDto } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
@@ -54,10 +56,12 @@ const example = {
   "pysparkCode": null,
   "pythonExtensions": null,
   "stackType": null,
+  "organizationId": null,
   "generatedAt": null,
   "toolIds": null,
   "createdAt": null,
   "updatedAt": null,
+  "pipelineYaml": null,
 } satisfies AgentDto
 
 console.log(example)

@@ -6,6 +6,7 @@
 
 Name | Type
 ------------ | -------------
+`name` | string
 `model` | string
 `trainingFile` | string
 `validationFile` | string
@@ -15,10 +16,11 @@ Name | Type
 ## Example
 
 ```typescript
-import type { TrainingRequestBean } from ''
+import type { TrainingRequestBean } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
+  "name": null,
   "model": null,
   "trainingFile": null,
   "validationFile": null,

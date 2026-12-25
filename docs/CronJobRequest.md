@@ -21,7 +21,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { CronJobRequest } from ''
+import type { CronJobRequest } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {

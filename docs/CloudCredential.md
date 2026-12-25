@@ -13,9 +13,11 @@ Name | Type
 `apiKey` | string
 `apiSecret` | string
 `organizationId` | string
+`endCustomerId` | string
 `projectId` | string
 `region` | string
 `endpoint` | string
+`model` | string
 `accessKeyId` | string
 `secretAccessKey` | string
 `sessionToken` | string
@@ -63,11 +65,12 @@ Name | Type
 `googleSearchEngineId` | string
 `bingSearchApiKey` | string
 `enabled` | boolean
+`providerEnum` | string
 
 ## Example
 
 ```typescript
-import type { CloudCredential } from ''
+import type { CloudCredential } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
@@ -78,9 +81,11 @@ const example = {
   "apiKey": null,
   "apiSecret": null,
   "organizationId": null,
+  "endCustomerId": null,
   "projectId": null,
   "region": null,
   "endpoint": null,
+  "model": null,
   "accessKeyId": null,
   "secretAccessKey": null,
   "sessionToken": null,
@@ -128,6 +133,7 @@ const example = {
   "googleSearchEngineId": null,
   "bingSearchApiKey": null,
   "enabled": null,
+  "providerEnum": null,
 } satisfies CloudCredential
 
 console.log(example)

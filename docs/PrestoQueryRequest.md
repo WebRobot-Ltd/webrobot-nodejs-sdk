@@ -15,7 +15,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { PrestoQueryRequest } from ''
+import type { PrestoQueryRequest } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {

@@ -17,7 +17,7 @@ Name | Type
 ## Example
 
 ```typescript
-import type { ImportOptionsDto } from ''
+import type { ImportOptionsDto } from '@webrobot/sdk'
 
 // TODO: Update the object below with actual values
 const example = {
